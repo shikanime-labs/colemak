@@ -4,11 +4,5 @@
     "config:best-practices",
     "security:openssf-scorecard"
   ],
-  "nix": { "enabled": true },
-  "postUpgradeTasks": {
-    "commands": ["nix fmt"],
-    "executionMode": "branch",
-    "fileFilters": ["**/*.nix"],
-    "installTools": { "nix": {} }
-  }
+  "nix": { "enabled": true }
 }
