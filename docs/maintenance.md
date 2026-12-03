@@ -7,8 +7,8 @@ How this repo keeps its flake inputs current and its Nix sources formatted.
 Renovate drives dependency upkeep from `.github/renovate.json`:
 
 - Extends `config:best-practices` and `security:openssf-scorecard`.
-- The `nix` manager is enabled, so every flake input (`nixpkgs`, `devenv`,
-  `devlib`, `flake-parts`, `git-hooks`, `treefmt-nix`) gets update PRs.
+- The `nix` manager is enabled, so every flake input in `flake.lock` gets
+  update PRs.
 
 The config carries no `postUpgradeTasks` block. The Mend-hosted Renovate app
 only runs post-upgrade commands that match its global allowlist, and
