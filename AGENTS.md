@@ -44,7 +44,6 @@ across Helix, Zed (Helix mode), and Neovim.
 - Never `gh pr merge` on a stacked PR — only `gh stack merge` lands stacks.
 - Never force-push stack branches; `gh stack` owns the branch pointers.
 
-
 ## Protect `main`
 
 - Require 1 approving review
